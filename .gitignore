@@ -1,0 +1,11 @@
+﻿.env
+*.bak
+*.key
+*.pem
+*.png
+*.jpg
+*.jpeg
+*.tar.gz
+*.zip
+sing-box.json
+chrome-local/
